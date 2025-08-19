@@ -1,0 +1,10 @@
+services:
+  db:
+    image: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: rootPass
+      MYSQL_DATABASE: a14
+      MYSQL_USER: user
+      MYSQL_PASSWORD: userPass
+    ports:
+      - 3306:3306
